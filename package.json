@@ -1,0 +1,30 @@
+{
+  "name": "lacebug-provingprovider",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Minimal reproduction: how DApps use getProvingProvider() and how Lace should implement it",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@midnight-ntwrk/dapp-connector-api": "4.0.1",
+    "@midnight-ntwrk/midnight-js-types": "4.0.4",
+    "@midnight-ntwrk/midnight-js-fetch-zk-config-provider": "4.0.4",
+    "@midnight-ntwrk/ledger-v8": "8.0.3",
+    "buffer": "^6.0.3",
+    "process": "^0.11.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^5.5.3",
+    "vite": "^8.0.10",
+    "vite-plugin-wasm": "^3.3.0"
+  }
+}

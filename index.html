@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>getProvingProvider() — Minimal Reproduction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 2rem; }
+    h1 { margin-bottom: 0.5rem; }
+    .subtitle { color: #999; margin-bottom: 2rem; }
+    button { padding: 0.5rem 1rem; border: 1px solid #555; background: #222; color: #eee; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #333; }
+    button:disabled { opacity: 0.4; cursor: not-allowed; }
+    pre { background: #1a1a1a; border: 1px solid #333; border-radius: 4px; padding: 1rem; overflow-x: auto; white-space: pre-wrap; margin: 0.5rem 0; font-size: 0.85rem; max-height: 400px; overflow-y: auto; }
+    .step { margin: 1rem 0; padding: 1rem; border-left: 3px solid #444; }
+    .step.pass { border-left-color: #4a4; }
+    .step.fail { border-left-color: #a44; }
+    .step.pending { border-left-color: #aa4; }
+    .label { font-weight: bold; margin-bottom: 0.25rem; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
